@@ -3,7 +3,7 @@ import json, os, time
 from pathlib import Path
 import requests
 
-API = "https://graph.instagram.com"
+API = "https://graph.facebook.com/v27.0"
 
 
 def call(method, path, **params):
