@@ -10,3 +10,8 @@ FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 OLLAMA_IMAGE = "ollama/ollama:0.40.20"
 OLLAMA_MODEL = "qwen2.5:3b"
 PIPER_VOICE = "en_US-lessac-medium"   # English voice
+
+# Pictures: free Cloudflare Workers AI. The same mascot appears in every scene.
+IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell"
+CHARACTER = ("a cute small white robot mascot with big round blue eyes and an orange scarf")
+STYLE = "3D animated movie style, cinematic lighting, vibrant colors, subject centered, no text"
