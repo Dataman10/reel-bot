@@ -45,7 +45,7 @@ def check(text):
     ):
         raise ValueError(f"Bad script: {data}")
 
-    data["lines"] = lines[:8]
+    data["lines"] = lines[:6]
     tags = data.get("hashtags")
     data["hashtags"] = [str(tag) for tag in tags][:5] if isinstance(tags, list) else []
     data["caption"] = str(data.get("caption", ""))
@@ -60,13 +60,17 @@ def make_prompt():
         else []
     )
     return (
-        f"Write a 30 second Instagram Reel in {config.LANGUAGE} about {config.NICHE}. "
+        f"Write a 25 second Instagram Reel in {config.LANGUAGE} about {config.NICHE}. "
         f"Do not repeat these topics: {past}. Only state facts you are confident are true. "
-        'Return JSON: {"topic": str, "lines": [6 to 8 short spoken sentences, the first is a hook], '
-        '"visuals": [one per line: a short picture description of what the robot mascot is doing, '
-        'with concrete objects, no text, no real people or brands], "caption": str, '
-        '"hashtags": [5 strings starting with #]}. Avoid exaggerated or disputed claims.'
+        "Stick to one topic. Use well known facts only. No percentages, statistics or "
+        "predictions, and no exaggerated or disputed claims. "
+        'Return JSON: {"topic": str, "lines": [5 or 6 spoken sentences of at most 12 words, '
+        'the first is a hook], "visuals": [one per line: a short picture description of what '
+        'the robot mascot is doing, with simple concrete objects, no text, no real people or '
+        'brands], "caption": str, "hashtags": [5 strings starting with #]}'
     )
+
+ 
 
 
 def groq_script(prompt):
