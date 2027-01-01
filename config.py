@@ -15,3 +15,9 @@ PIPER_VOICE = "en_US-lessac-medium"   # English voice
 IMAGE_MODEL = "@cf/black-forest-labs/flux-1-schnell"
 CHARACTER = ("a cute small white robot mascot with big round blue eyes and an orange scarf")
 STYLE = "3D animated movie style, cinematic lighting, vibrant colors, subject centered, no text"
+
+# Trending news (Tavily). Only these sites are used.
+USE_NEWS = True
+NEWS_QUERY = "latest artificial intelligence and technology announcements"
+NEWS_SITES = ["reuters.com", "apnews.com", "bbc.com", "theverge.com", "techcrunch.com",
+              "arstechnica.com", "wired.com", "technologyreview.com"]
