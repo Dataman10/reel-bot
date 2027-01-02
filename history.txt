@@ -1,3 +1,4 @@
 The first computer bug was a literal moth
 AI breakthroughs in math
 Google adds guardrails to Gemini AI to protect cryptography
+Ada Lovelace – the first computer programmer
